@@ -344,6 +344,9 @@ public class LoginView extends JPanel implements ActionListener, PropertyChangeL
     }
 }
 ```
+My note: so here, objects themselves are not responsible for notifying
+that they have changed. PropertyChangeSupport acts as the notifier, and 
+listeners act as the observers.
 
 Here is a simple ViewModel that uses `PropertyChangeSupport` to notify its Observers when its state changes. In the Login example, this happens when a Presenter is done updating its ViewModel.
 ```java
