@@ -13,6 +13,7 @@ class OddSumTest {
 
     @Test
     void sumsValuesAtOddIndices() {
+
         assertEquals(60, OddSum.oddSum(new int[]{10, 20, 30, 40, 50}));
     }
 
